@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mael & Julia — 2 meses 🤍</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#08070b;
+    color:#fff;
+    font-family:'DM Sans',sans-serif;
+    overflow-x:hidden;
+}
+
+/* =========================
+   FUNDO
+========================= */
+
+.background{
+    position:fixed;
+    inset:0;
+    z-index:-5;
+    overflow:hidden;
+}
+
+.glow{
+    position:absolute;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    filter:blur(120px);
+    opacity:.15;
+}
+
+.glow.one{
+    background:#9c55ff;
+    top:-150px;
+    left:-100px;
+}
+
+.glow.two{
+    background:#ff69b4;
+    bottom:-200px;
+    right:-150px;
+}
+
+/* ESTRELAS */
+
+.star{
+    position:absolute;
+    width:2px;
+    height:2px;
+    border-radius:50%;
+    background:white;
+    opacity:.4;
+    animation:piscar 3s infinite alternate;
+}
+
+@keyframes piscar{
+    from{opacity:.15}
+    to{opacity:.9}
+}
+
+/* =========================
+   ENTRADA
+========================= */
+
+#entrada{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:25px;
+    text-align:center;
+}
+
+.entrada{
+    width:100%;
+    max-width:700px;
+}
+
+.eyebrow{
+    color:#c89aff;
+    text-transform:uppercase;
+    letter-spacing:4px;
+    font-size:11px;
+    margin-bottom:25px;
+}
+
+.entrada h1{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(55px,12vw,100px);
+    line-height:.95;
+    font-weight:500;
+}
+
+.entrada h1 span{
+    color:#d5a2ff;
+}
+
+.entrada p{
+    color:#a9a3ae;
+    margin:30px auto;
+    max-width:500px;
+    line-height:1.8;
+}
+
+/* MÚSICA */
+
+.music-button{
+    border:1px solid rgba(255,255,255,.18);
+    background:rgba(255,255,255,.06);
+    color:white;
+    padding:15px 24px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:14px;
+    transition:.3s;
+}
+
+.music-button:hover{
+    background:white;
+    color:#111;
+    transform:translateY(-3px);
+}
+
+.music-status{
+    margin-top:12px;
+    color:#77727d;
+    font-size:11px;
+}
+
+/* BOTÃO ENTRAR */
+
+.enter{
+    margin-top:35px;
+    padding:16px 35px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#111;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.enter:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   SITE
+========================= */
+
+#site{
+    display:none;
+}
+
+/* NAV */
+
+nav{
+    position:fixed;
+    z-index:50;
+    top:18px;
+    left:50%;
+    transform:translateX(-50%);
+    padding:10px 18px;
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:50px;
+    background:rgba(10,8,14,.75);
+    backdrop-filter:blur(15px);
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:#aaa5af;
+    text-decoration:none;
+    font-size:11px;
+}
+
+nav a:hover{
+    color:white;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero-content{
+    max-width:850px;
+}
+
+.hero-small{
+    color:#b988e7;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    font-size:11px;
+}
+
+.hero h2{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(55px,11vw,110px);
+    line-height:.95;
+    font-weight:500;
+    margin:25px 0;
+}
+
+.hero h2 span{
+    color:#d39dff;
+}
+
+.hero p{
+    color:#aaa5af;
+    max-width:600px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* =========================
+   SEÇÕES
+========================= */
+
+section{
+    padding:110px 20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+.label{
+    color:#b987e4;
+    font-size:11px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+.title{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(38px,7vw,60px);
+    font-weight:500;
+    margin-bottom:35px;
+}
+
+/* =========================
+   WHATSAPP
+========================= */
+
+.whatsapp-section{
+    text-align:center;
+}
+
+.phone{
+    width:100%;
+    max-width:380px;
+    height:620px;
+    margin:50px auto 0;
+    background:#111;
+    border:7px solid #202024;
+    border-radius:38px;
+    overflow:hidden;
+    box-shadow:0 30px 80px rgba(0,0,0,.5);
+    text-align:left;
+}
+
+/* TOPO */
+
+.wa-header{
+    height:70px;
+    background:#202c33;
+    display:flex;
+    align-items:center;
+    padding:10px 15px;
+    gap:12px;
+}
+
+.wa-avatar{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#8d4de8,#e477b7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+
+.wa-name{
+    font-size:14px;
+    font-weight:600;
+}
+
+.wa-members{
+    font-size:10px;
+    color:#aeb5b8;
+    margin-top:3px;
+}
+
+/* CHAT */
+
+.chat{
+    height:550px;
+    padding:20px 12px;
+    background:
+        radial-gradient(circle at 20% 20%,rgba(255,255,255,.025),transparent 20%),
+        #0b141a;
+    overflow:hidden;
+}
+
+.date{
+    text-align:center;
+    margin:5px auto 20px;
+    width:max-content;
+    padding:5px 10px;
+    border-radius:7px;
+    background:#182229;
+    color:#9ba4a8;
+    font-size:9px;
+}
+
+/* MENSAGENS */
+
+.message{
+    max-width:80%;
+    padding:8px 10px 17px;
+    margin-bottom:8px;
+    border-radius:8px;
+    font-size:12px;
+    line-height:1.45;
+    position:relative;
+    opacity:0;
+    transform:translateY(10px);
+    animation:messageIn .6s forwards;
+}
+
+@keyframes messageIn{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.other{
+    background:#202c33;
+    margin-right:auto;
+}
+
+.me{
+    background:#005c4b;
+    margin-left:auto;
+}
+
+.sender{
+    color:#d29cff;
+    font-size:10px;
+    font-weight:bold;
+    margin-bottom:3px;
+}
+
+.time{
+    position:absolute;
+    right:7px;
+    bottom:4px;
+    color:#9ba4a8;
+    font-size:8px;
+}
+
+/* =========================
+   CARTA
+========================= */
+
+.carta{
+    padding:40px;
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:25px;
+    background:rgba(255,255,255,.035);
+    color:#d0cbd3;
+    line-height:2;
+}
+
+.carta strong{
+    color:white;
+}
+
+/* =========================
+   DISTÂNCIA
+========================= */
+
+.distance{
+    display:grid;
+    grid-template-columns:1fr auto 1fr;
+    gap:25px;
+    align-items:center;
+    margin-top:45px;
+}
+
+.place{
+    padding:30px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.1);
+    background:rgba(255,255,255,.035);
+}
+
+.place small{
+    color:#77727d;
+}
+
+.place h3{
+    margin:10px 0;
+    font-size:22px;
+}
+
+.route{
+    width:100px;
+    height:1px;
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #ca8cff,
+        transparent
+    );
+}
+
+/* =========================
+   CONTADOR
+========================= */
+
+.counter{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    margin-top:40px;
+}
+
+.box{
+    padding:30px 15px;
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    background:rgba(255,255,255,.035);
+}
+
+.box strong{
+    display:block;
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+    color:#d29aff;
+}
+
+.box span{
+    color:#85808a;
+    font-size:10px;
+    letter-spacing:2px;
+}
+
+/* =========================
+   TIMELINE
+========================= */
+
+.timeline{
+    margin-top:50px;
+    border-left:1px solid #76528e;
+    padding-left:30px;
+}
+
+.event{
+    margin-bottom:45px;
+    position:relative;
+}
+
+.event::before{
+    content:"";
+    position:absolute;
+    width:9px;
+    height:9px;
+    background:#d19bff;
+    border-radius:50%;
+    left:-35px;
+    top:6px;
+    box-shadow:0 0 15px #c379ff;
+}
+
+.event h3{
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+.event p{
+    color:#a6a0a9;
+    line-height:1.8;
+}
+
+/* =========================
+   FRASE
+========================= */
+
+.quote{
+    min-height:70vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.quote p{
+    max-width:850px;
+    font-family:'Playfair Display',serif;
+    font-size:clamp(32px,6vw,60px);
+    line-height:1.35;
+}
+
+.quote span{
+    color:#d29cff;
+}
+
+/* =========================
+   FINAL
+========================= */
+
+.final{
+    text-align:center;
+    padding-bottom:150px;
+}
+
+.final h2{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(45px,8vw,70px);
+    font-weight:500;
+}
+
+.final p{
+    max-width:600px;
+    margin:25px auto;
+    color:#aaa5ae;
+    line-height:1.9;
+}
+
+.signature{
+    margin-top:45px;
+    color:#d19bff;
+    font-family:'Playfair Display',serif;
+    font-size:27px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+    nav{
+        display:none;
+    }
+
+    section{
+        padding:80px 18px;
+    }
+
+    .carta{
+        padding:25px;
+        font-size:15px;
+    }
+
+    .distance{
+        grid-template-columns:1fr;
+    }
+
+    .route{
+        width:1px;
+        height:60px;
+        margin:auto;
+    }
+
+    .counter{
+        grid-template-columns:1fr;
+    }
+
+    .phone{
+        height:590px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background">
+
+    <div class="glow one"></div>
+    <div class="glow two"></div>
+
+</div>
+
+
+<!-- ESTRELAS -->
+
+<script>
+
+for(let i=0;i<140;i++){
+
+    const star=document.createElement("div");
+
+    star.className="star";
+
+    star.style.left=Math.random()*100+"%";
+    star.style.top=Math.random()*100+"%";
+
+    star.style.animationDelay=Math.random()*4+"s";
+
+    document.body.appendChild(star);
+
+}
+
+</script>
+
+
+<!-- MÚSICA -->
+
+<audio id="music" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- =========================
+     ENTRADA
+========================= -->
+
+<div id="entrada">
+
+    <div class="entrada">
+
+        <div class="eyebrow">
+            uma surpresa para você
+        </div>
+
+        <h1>
+            Mael <span>&</span> Julia
+        </h1>
+
+        <p>
+            Dois meses de uma história que começou
+            de um jeito completamente inesperado.
+        </p>
+
+        <!-- BOTÃO DE MÚSICA LOGO NO COMEÇO -->
+
+        <button class="music-button" onclick="toggleMusic()">
+
+            🎵
+            <span id="musicText">
+                tocar nossa música
+            </span>
+
+        </button>
+
+        <div class="music-status">
+            coloque seu arquivo <b>musica.mp3</b> no GitHub
+        </div>
+
+        <br>
+
+        <button class="enter" onclick="entrar()">
+            entrar na nossa história →
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     SITE
+========================= -->
+
+<div id="site">
+
+<nav>
+
+    <a href="#inicio">Início</a>
+    <a href="#whatsapp">Como começou</a>
+    <a href="#carta">Carta</a>
+    <a href="#final">Nós</a>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+        <div class="hero-small">
+            2 meses de nós
+        </div>
+
+        <h2>
+            Mael
+            <span>&</span>
+            Julia
+        </h2>
+
+        <p>
+            Algumas histórias começam com grandes acontecimentos.
+            A nossa começou com uma simples mensagem
+            em um grupo de WhatsApp.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- WHATSAPP -->
+
+<section class="whatsapp-section" id="whatsapp">
+
+    <div class="container">
+
+        <div class="label">
+            onde tudo começou
+        </div>
+
+        <h2 class="title">
+            Era só mais um grupo...
+        </h2>
+
+        <p style="color:#9f99a4;line-height:1.8;max-width:600px;margin:auto;">
+            Até que duas pessoas que nem imaginavam
+            o que aconteceria depois começaram a conversar.
+        </p>
+
+
+        <!-- CELULAR -->
+
+        <div class="phone">
+
+            <div class="wa-header">
+
+                <div class="wa-avatar">
+                    G
+                </div>
+
+                <div>
+
+                    <div class="wa-name">
+                        Grupo dos amigos
+                    </div>
+
+                    <div class="wa-members">
+                        Mael, Julia e mais 47 pessoas
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="chat">
+
+                <div class="date">
+                    HOJE
+                </div>
+
+
+                <div class="message other"
+                     style="animation-delay:.5s">
+
+                    <div class="sender">
+                        Julia
+                    </div>
+
+                    gente alguém sabe disso? kkkkk
+
+                    <span class="time">
+                        20:41
+                    </span>
+
+                </div>
+
+
+                <div class="message me"
+                     style="animation-delay:1.5s">
+
+                    kkkkk eu sei
+
+                    <span class="time">
+                        20:42
+                    </span>
+
+                </div>
+
+
+                <div class="message other"
+                     style="animation-delay:2.5s">
+
+                    <div class="sender">
+                        Julia
+                    </div>
+
+                    sério?? 😂
+
+                    <span class="time">
+                        20:42
+                    </span>
+
+                </div>
+
+
+                <div class="message me"
+                     style="animation-delay:3.5s">
+
+                    sério, deixa eu te explicar
+
+                    <span class="time">
+                        20:43
+                    </span>
+
+                </div>
+
+
+                <div class="message other"
+                     style="animation-delay:4.5s">
+
+                    <div class="sender">
+                        Julia
+                    </div>
+
+                    pode falar kkkkk
+
+                    <span class="time">
+                        20:44
+                    </span>
+
+                </div>
+
+
+                <div class="message me"
+                     style="animation-delay:5.5s">
+
+                    aí começa a nossa história...
+
+                    <span class="time">
+                        20:44
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HISTÓRIA -->
+
+<section>
+
+<div class="container">
+
+    <div class="label">
+        e então...
+    </div>
+
+    <h2 class="title">
+        Você deixou de ser só uma pessoa do grupo.
+    </h2>
+
+    <div class="carta">
+
+        <p>
+            No começo era só conversa.
+        </p>
+
+        <br>
+
+        <p>
+            Depois vieram as mensagens fora do grupo,
+            as conversas que duravam mais do que deveriam,
+            as risadas, as brincadeiras e aquela vontade
+            de sempre continuar falando.
+        </p>
+
+        <br>
+
+        <p>
+            Sem perceber, você começou a ocupar
+            um espaço diferente na minha vida.
+        </p>
+
+        <br>
+
+        <p>
+            E quando percebi...
+        </p>
+
+        <br>
+
+        <p>
+            já era você.
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- DISTÂNCIA -->
+
+<section>
+
+<div class="container">
+
+    <div class="label">
+        nós dois
+    </div>
+
+    <h2 class="title">
+        Mesmo separados por quilômetros.
+    </h2>
+
+    <p style="color:#aaa5af;line-height:1.8;">
+        Você no Rio Grande do Sul,
+        eu longe de você.
+        Mas existe uma distância que nenhum mapa consegue medir:
+        a distância entre duas pessoas que não sentem nada.
+        E essa definitivamente não é a nossa.
+    </p>
+
+
+    <div class="distance">
+
+        <div class="place">
+
+            <small>
+                DE UM LADO
+            </small>
+
+            <h3>
+                Mael 🤍
+            </h3>
+
+            <p>
+                Pensando em você.
+            </p>
+
+        </div>
+
+
+        <div class="route"></div>
+
+
+        <div class="place">
+
+            <small>
+                DO OUTRO
+            </small>
+
+            <h3>
+                Julia 🤍
+            </h3>
+
+            <p>
+                Rio Grande do Sul.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- CONTADOR -->
+
+<section>
+
+<div class="container" style="text-align:center;">
+
+    <div class="label">
+        nosso tempo
+    </div>
+
+    <h2 class="title">
+        2 meses.
+    </h2>
+
+    <div class="counter">
+
+        <div class="box">
+            <strong>2</strong>
+            <span>MESES</span>
+        </div>
+
+        <div class="box">
+            <strong>∞</strong>
+            <span>SONHOS</span>
+        </div>
+
+        <div class="box">
+            <strong>1</strong>
+            <span>NÓS</span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- CARTA -->
+
+<section id="carta">
+
+<div class="container">
+
+    <div class="label">
+        uma carta
+    </div>
+
+    <h2 class="title">
+        Para a Julia.
+    </h2>
+
+    <div class="carta">
+
+        <p>
+            Julia, meu amor...
+        </p>
+
+        <br>
+
+        <p>
+            Hoje são 2 meses de nós.
+            E eu não queria deixar essa data passar
+            como se fosse apenas mais um dia.
+        </p>
+
+        <br>
+
+        <p>
+            Porque para mim você não é apenas mais uma pessoa.
+            Você é a pessoa que conseguiu transformar
+            um simples grupo de WhatsApp em uma das
+            histórias mais especiais que eu já vivi.
+        </p>
+
+        <br>
+
+        <p>
+            Eu nunca imaginaria que conhecer alguém
+            daquele jeito faria tanta diferença na minha vida.
+        </p>
+
+        <br>
+
+        <p>
+            A distância às vezes aperta.
+            Dá vontade de estar perto,
+            de poder te abraçar,
+            olhar para você e falar pessoalmente
+            tudo aquilo que eu escrevo aqui.
+        </p>
+
+        <br>
+
+        <p>
+            Mas mesmo de longe,
+            você consegue estar presente nos meus dias.
+        </p>
+
+        <br>
+
+        <p>
+            Obrigado por cada conversa,
+            cada risada,
+            cada momento,
+            cada carinho e por cada vez que
+            você escolheu ficar comigo.
+        </p>
+
+        <br>
+
+        <p>
+            Eu não sei exatamente o que o futuro
+            vai colocar no nosso caminho.
+        </p>
+
+        <br>
+
+        <p>
+            Mas eu sei uma coisa:
+            eu quero continuar descobrindo esse futuro
+            com você.
+        </p>
+
+        <br>
+
+        <p>
+            <strong>
+                Feliz 2 meses, Julia.
+                Eu amo você.
+            </strong>
+        </p>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- TIMELINE -->
+
+<section>
+
+<div class="container">
+
+    <div class="label">
+        nossa história
+    </div>
+
+    <h2 class="title">
+        Do grupo até aqui.
+    </h2>
+
+    <div class="timeline">
+
+        <div class="event">
+
+            <h3>📱 O grupo</h3>
+
+            <p>
+                Mael e Julia se conheceram em um simples
+                grupo de WhatsApp.
+            </p>
+
+        </div>
+
+
+        <div class="event">
+
+            <h3>💬 As conversas</h3>
+
+            <p>
+                O que começou como conversa foi ficando
+                cada vez mais importante.
+            </p>
+
+        </div>
+
+
+        <div class="event">
+
+            <h3>❤️ O sentimento</h3>
+
+            <p>
+                Em algum momento deixou de ser apenas
+                conversa e virou sentimento.
+            </p>
+
+        </div>
+
+
+        <div class="event">
+
+            <h3>🤍 2 meses</h3>
+
+            <p>
+                E hoje estamos aqui.
+                Dois meses de namoro,
+                uma história começando
+                e muito ainda para viver.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- FRASE -->
+
+<section class="quote">
+
+    <p>
+        “Talvez o destino tenha colocado você
+        em um grupo de WhatsApp...
+        <br><br>
+        <span>
+        só para colocar você na minha vida.
+ 
